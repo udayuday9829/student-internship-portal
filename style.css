@@ -1,0 +1,398 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: white;
+}
+
+header {
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111a30;
+    border-bottom: 1px solid #29334e;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header h2 span {
+    color: #a797ff;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #c5cbe0;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #9d91ff;
+}
+
+.hero {
+    margin: 35px auto;
+    padding: 65px 8%;
+    max-width: 1150px;
+    min-height: 350px;
+    border-radius: 22px;
+    background: linear-gradient(120deg, #25204d, #18374b);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+}
+
+.tagline {
+    color: #70e6d9;
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 55px);
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #a99aff;
+}
+
+.hero p:not(.tagline) {
+    color: #c4cce0;
+    margin: 18px 0 25px;
+    line-height: 1.7;
+}
+
+.main-btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #a797ff, #6ee7df);
+    color: #10162a;
+    padding: 13px 22px;
+    border-radius: 9px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.hero-icon {
+    font-size: 150px;
+    color: #75e6df;
+    text-shadow: 0 0 50px #75e6df;
+}
+
+.stats {
+    max-width: 1100px;
+    margin: 30px auto 65px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    padding: 0 20px;
+}
+
+.stats div {
+    background: #151f35;
+    padding: 23px;
+    border: 1px solid #29344d;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.stats h2 {
+    color: #9f92ff;
+    font-size: 28px;
+}
+
+.stats p {
+    color: #aeb9d0;
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+.section {
+    max-width: 1100px;
+    margin: 0 auto 70px;
+    padding: 0 20px;
+}
+
+.section h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #9ba8c1;
+    margin-bottom: 25px;
+}
+
+.filters {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.filters input,
+.filters select {
+    padding: 13px;
+    border: 1px solid #303b55;
+    background: #151f35;
+    color: white;
+    border-radius: 8px;
+    outline: none;
+}
+
+.filters input {
+    flex: 1;
+    min-width: 120px;
+}
+
+.job-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.job-card {
+    background: #151f35;
+    padding: 22px;
+    border: 1px solid #2c3852;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.job-card:hover {
+    transform: translateY(-6px);
+    border-color: #9d91ff;
+    box-shadow: 0 10px 30px #0005;
+}
+
+.company {
+    color: #70e6d9;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.job-card h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.job-card p {
+    color: #aeb9d0;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.skills {
+    margin: 15px 0;
+}
+
+.skills span {
+    display: inline-block;
+    background: #29304b;
+    color: #c7bdff;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 10px;
+    margin: 3px;
+}
+
+.job-card button,
+#applicationForm button {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #a797ff, #6ee7df);
+    color: #10162a;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.job-card button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#noResults {
+    color: #aeb9d0;
+    padding: 25px;
+}
+
+.empty {
+    color: #aeb9d0;
+    padding: 25px;
+    background: #151f35;
+    border-radius: 12px;
+}
+
+.application-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #151f35;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 1px solid #29344d;
+    gap: 10px;
+}
+
+.application-item p {
+    color: #aeb9d0;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.status {
+    color: #70e6a9;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+footer {
+    background: #111a30;
+    border-top: 1px solid #29344d;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    color: #a797ff;
+}
+
+footer p {
+    color: #aeb9d0;
+    margin: 8px;
+}
+
+footer small {
+    color: #77849e;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #000b;
+    z-index: 20;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.modal-content {
+    position: relative;
+    background: #17223a;
+    border: 1px solid #3b4561;
+    border-radius: 16px;
+    padding: 30px;
+    width: 100%;
+    max-width: 430px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-content h2 {
+    margin-bottom: 10px;
+}
+
+.modal-content p {
+    color: #aeb9d0;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.close {
+    position: absolute;
+    right: 17px;
+    top: 10px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+#applicationForm input,
+#applicationForm textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 7px 0;
+    background: #0c1427;
+    border: 1px solid #34405b;
+    border-radius: 7px;
+    color: white;
+    outline: none;
+}
+
+#applicationForm textarea {
+    resize: vertical;
+}
+
+@media(max-width: 800px) {
+    .job-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-icon {
+        font-size: 90px;
+    }
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 17px;
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    nav {
+        gap: 14px;
+        font-size: 12px;
+    }
+
+    .hero {
+        margin: 18px;
+        padding: 35px 22px;
+    }
+
+    .hero-icon {
+        display: none;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+        margin-top: 20px;
+    }
+
+    .job-container {
+        grid-template-columns: 1fr;
+    }
+
+    .filters {
+        flex-direction: column;
+    }
+
+    .filters input,
+    .filters select {
+        width: 100%;
+    }
+}

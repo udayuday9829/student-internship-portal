@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InternHub - Student Internship Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>✦ Intern<span>Hub</span></h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#internships">Internships</a>
+        <a href="#applications">My Applications</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <p class="tagline">YOUR CAREER STARTS HERE</p>
+        <h1>Find Your Internship.<br>
+        <span>Build Your Future.</span></h1>
+        <p>Discover opportunities, learn new skills and take your first step towards success.</p>
+        <a href="#internships" class="main-btn">Explore Internships ↗</a>
+    </div>
+    <div class="hero-icon">✦</div>
+</section>
+
+<section class="stats">
+    <div><h2 id="totalJobs">6</h2><p>Available Internships</p></div>
+    <div><h2 id="totalApplied">0</h2><p>Applications Sent</p></div>
+    <div><h2>100%</h2><p>Career Growth</p></div>
+</section>
+
+<section class="section" id="internships">
+    <h2>Explore Internships</h2>
+    <p class="subtitle">Find the right opportunity for your skills.</p>
+
+    <div class="filters">
+        <input type="text" id="search" placeholder="Search internships...">
+
+        <select id="category">
+            <option value="all">All Categories</option>
+            <option value="Development">Development</option>
+            <option value="Design">Design</option>
+            <option value="Data">Data</option>
+            <option value="Marketing">Marketing</option>
+        </select>
+
+        <select id="workType">
+            <option value="all">All Work Types</option>
+            <option value="Remote">Remote</option>
+            <option value="Hybrid">Hybrid</option>
+            <option value="On-site">On-site</option>
+        </select>
+    </div>
+
+    <div class="job-container" id="jobContainer"></div>
+    <p id="noResults" hidden>No internships found!</p>
+</section>
+
+<section class="section" id="applications">
+    <h2>My Applications</h2>
+    <p class="subtitle">Track your submitted internship applications.</p>
+    <div id="applicationList">
+        <p class="empty">You haven't applied for any internships yet.</p>
+    </div>
+</section>
+
+<footer>
+    <h2>✦ InternHub</h2>
+    <p>Learn Today. Lead Tomorrow.</p>
+    <small>Student Internship Portal | Frontend Project</small>
+</footer>
+
+<!-- Application Popup -->
+<div class="modal" id="applicationModal">
+    <div class="modal-content">
+        <button class="close" onclick="closeModal()">×</button>
+
+        <h2>Apply for Internship</h2>
+        <p id="selectedJob"></p>
+
+        <form id="applicationForm">
+            <input type="hidden" id="jobId">
+
+            <input type="text" id="studentName"
+                   placeholder="Your Full Name" required>
+
+            <input type="email" id="studentEmail"
+                   placeholder="Email Address" required>
+
+            <input type="text" id="studentCourse"
+                   placeholder="Course / Qualification" required>
+
+            <textarea id="studentNote"
+                      placeholder="Short Introduction (Optional)"></textarea>
+
+            <button type="submit">Submit Application ↗</button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
